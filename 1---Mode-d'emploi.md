@@ -18,7 +18,8 @@ Puis il peut consulter l'historique de toutes les commandes passées sur le site
 
 ### Mise à jour de la liste des produits disponibles
 En tant qu’employé de CompHorlo, j’entre l’adresse Internet : mon-nom-de-domaine.com/wp-admin
-On entre son login et mot de passe d’employé CompHorlo.
+
+Puis on entre son login et mot de passe d’employé CompHorlo.
 
 Après validation de l’email et mot de passe, le système vous identifie comme administrateur, éditeur d’articles ou auteur et affiche la console d’administration de WordPress.
 
