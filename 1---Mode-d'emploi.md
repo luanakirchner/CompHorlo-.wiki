@@ -1,6 +1,6 @@
 ### Recherche d’un produit dans le stock
 
-->[Recherche d'un produit dans le stock](https://raw.githubusercontent.com/luanakirchner/CompHorlo-/master/captures-%C3%A9cran-accueil-internaute-produits-encadr%C3%A9.jpg)<-
+[Recherche d'un produit dans le stock](https://raw.githubusercontent.com/luanakirchner/CompHorlo-/master/captures-%C3%A9cran-accueil-internaute-produits-encadr%C3%A9.jpg)
 
 Lorsqu'on clique sur le lien "Produits", on peut interroger le catalogue actuellement sur le site et afficher :
 * le nom du modèle
