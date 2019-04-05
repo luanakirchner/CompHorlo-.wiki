@@ -34,7 +34,7 @@ En tant qu’employé de CompHorlo, j’entre l’adresse Internet : mon-nom-de-
 
 Vous devrez alors entrer votre login et mot de passe d’employé CompHorlo.
 
-![Interface d'administration Wordpress](https://raw.githubusercontent.com/luanakirchner/CompHorlo-/master/captures-%C3%A9cran-login-interface-admin.jpg)
+![login interface admin](https://raw.githubusercontent.com/luanakirchner/CompHorlo-/master/captures-%C3%A9cran-login-interface-admin.jpg)
 
 Après validation, le système vous identifie comme administrateur, éditeur d’articles ou auteur, selon les droits qui vous ont été attribués. Le tableau de bord de WordPress s'affiche.
 
